@@ -5,32 +5,32 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    https://img.magnific.com/free-vector/blue-circle-with-white-user_78370-4707.jpg?semt=ais_hybrid&w=740&q=80
-</head>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
-    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
-    crossorigin="anonymous" referrerpolicy="no-referrer" />
-<style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
         body {
-            margin: 0px
+            margin: 0px;
             font-family: sans-serif;
         }
-           a{
-            text-decoration:none;
-           }
+
         nav {
             background-color: black;
             color: white;
             display: flex;
+            justify-content: space-between;
             align-items: center;
             padding: 20px 5%;
-            justify-content: space-between;
+            position: sticky;
+            top: 0;
         }
 
         .role {
             display: flex;
             align-items: center;
             line-height: 0.4;
+
         }
 
         .role img {
@@ -45,17 +45,18 @@
             justify-content: space-evenly;
         }
 
+
         .nav-links a {
             color: white;
             text-decoration: none;
-            font-size: 1.2rem;
+            font-size: 1.5rem;
         }
 
         .about-container {
             display: flex;
-            background-color: rgb(0, 0, 0, 0.893);
             justify-content: space-between;
-            padding: 30px;
+            padding: 4% 30px;
+            background-color: rgba(0, 0, 0, 0.874);
             color: white;
         }
 
@@ -68,11 +69,11 @@
         }
 
         .about-description {
-            font-size: 2.5rem;
+            font-size: 3rem;
         }
 
         .about-hobby {
-            font-size: 1rem;
+            font-size: 1.5rem;
             color: gray;
             margin-bottom: 10%;
         }
@@ -84,50 +85,63 @@
             text-decoration: none;
             font-size: 1.2rem;
             padding: 15px;
+
         }
 
         .download-cv-link {
             background-color: inherit !important;
             border: 1px solid white;
-            margin-left: 10px;
+            margin-left: 5px;
         }
-        .projects-container{
+
+
+
+        .projects-container {
             background-color: rgba(0, 0, 0, 0.892);
             color: white;
             padding: 20px;
         }
-        .projects-container h1{
+
+        .projects-container h1 {
             text-align: center;
         }
-        .cards-group{
+
+        .cards-group {
             display: flex;
-           justify-content: space-evenly;
-            
+            justify-content: space-evenly;
         }
-        .card{
+
+        .card {
             width: 30%;
-            border: 1px solid rgba(245,245,245, 0.399);
-            padding: 15px;
-            border-radius: 5px;
+            border: 1px solid rgba(245, 245, 245, 0.414);
+            padding: 10px;
+            border-radius: 10px;
         }
-        .card img{
-            border-radius:10px;;
+
+        .card img {
+            width: 100%;
         }
-        .card p{
-            color: gray;       
-         }
-        .card button{
+
+        .card p {
+            color: rgba(190, 187, 187, 0.498);
+        }
+
+        .card button {
             background-color: inherit;
-            color:whhite;
-            padding:15px;
-            border-radius: 5px;
+            padding: 15px;
+            width: 40%;
+            font-size: 1.2rem;
             border: 1px solid white;
+            border-radius: 5px;
         }
-        .card button>a{
-            color: green
+
+        .card button a {
+            text-decoration: none;
+            color: green;
             font-size: 1.2rem;
         }
-         .services {
+
+        .services {
             width: 100%;
             background-color: #1a1a1a;
             padding-top: 40px;
@@ -135,20 +149,23 @@
             text-align: center;
             font-family: Arial, Helvetica, sans-serif;
         }
-          .services h1 {
+
+        .services h1 {
             color: white;
             font-size: 32px;
             margin-top: 0;
             margin-bottom: 30px;
         }
-          .service-container {
+
+        .service-container {
             display: flex;
             justify-content: center;
             align-items: stretch;
             gap: 10px;
             flex-wrap: wrap;
         }
-         .service-box {
+
+        .service-box {
             width: 170px;
             background-color: #222;
             border: 1px solid #333;
@@ -159,19 +176,25 @@
             text-align: center;
             transition: 0.3s;
         }
-          .service-box i {
-            color: #ffc814;
+
+        .service-box:hover {
+            border-color: #39ff14;
+            transform: translateY(-5px);
+        }
+
+        .service-box i {
+            color: #39ff14;
             font-size: 28px;
             margin-bottom: 15px;
         }
-        
+
         .service-box h2 {
-            color: rgb(240, 237, 237);
+            color: white;
             font-size: 18px;
             margin-top: 0;
             margin-bottom: 10px;
         }
-        
+
         .service-box p {
             color: #bdbdbd;
             font-size: 13px;
@@ -179,63 +202,86 @@
             margin-top: 0;
             margin-bottom: 0;
         }
-        
+
         .education-container {
-            background-color: black;
+            background-color: rgba(0, 0, 0, 0.892);
             color: white;
             padding: 20px 5%;
             text-align: center;
         }
-        
+
         .education-container table {
             width: 100%;
         }
-        
-        .education-container .table-head {
-            background-color: green;
+
+        .table-header {
+            background-color: rgb(22, 139, 22);
         }
-        
+
         .education-container table,
-        .education-container tr,
         .education-container th,
+        .education-container tr,
         .education-container td {
             border: 1px solid white;
             border-collapse: collapse;
             padding: 20px;
         }
-        
-        .achievement-contacts-parent {
-            background-color: #1a1a1a;
-            padding: 20px, 5%;
-            color: #bdbdbd;
+
+        .achievement-contact-container {
+            background-color: rgba(0, 0, 0, 0.892);
+            padding: 20px 5%;
+            color: rgba(246, 242, 242, 0.959);
             display: flex;
+            justify-content: space-around;
         }
-        
-        .achievement-contacts-parent div {
+
+        .achievement-container {
             width: 50%;
-            line-height: 1.5;
+            line-height: 2;
         }
-        
-        .achievement-contacts-parent i {
+
+        .achievement-contact-container i {
             color: green;
+            margin-right: 10px;
+
         }
-        
-        .achievement-contacts-parent ul,
-        .achievement-contacts-parent h1 {
+
+        .achievement-container ul,
+        .achievement-container h1 {
+
             margin: 0px;
         }
-        
+
+        .achievement-container ul {
+            padding-left: 0px;
+            margin-top: 10px;
+        }
+
         .achievement-container li,
         .contact-container p {
-            font-size: 1.3rem;
+            font-size: 1rem;
         }
-        
+
         ul {
             list-style-type: none;
         }
-        
+
+        .about-container {
+            line-height: 1.5;
+        }
+
+        .achievement-contact-container h1 {
+            font-size: 2rem;
+            line-height: 1.5;
+        }
+
+        .achievement-container h1,
+        .contact-container h1 {
+            margin: 0px;
+        }
+
         .contact-container a {
-            color: #bdbdbd;
+            text-decoration: none;
         }
 
         .declaration-container {
@@ -262,163 +308,286 @@
             position: absolute;
             left: 8px;
             top: -10px;
-            width: 90-px;
+            width: 160px;
             height: 2px;
             background-color: #488e32;
         }
-        @media (max-width:430px){
-            nav{
+
+        @media (max-width: 430px) {
+            nav {
                 flex-wrap: wrap;
             }
-            .nav-links{
+            .nav-links {
                 flex-wrap: wrap;
                 justify-content: flex-start;
             }
-            .about-container{
+            .about-container {
                 flex-direction: column;
-                line-hegiht: 3;
+                line-height: 3;
             }
-            .about-title{
+            .about-title {
                 font-size: 2rem;
             }
+            
         }
     </style>
+
 </head>
+
+</html>
+
+
+
+
+
 
 <body>
     <nav>
         <div class="role">
-            <img src="https://play-lh.googleusercontent.com/vunM-bQfA4bfpULNS9m3jndrvKLyQcWeVlHFORJFhmIFBmdY4LBEOOxuqMbfS3-n7e40oUE2oU98C6z1kKzCWA"
-                alt="logo" width="10%" />
+            <img src="https://www.placements.codegnan.com/logo.png" alt="logo" />
             <div>
-                <h1>Neduri Varun Surya</h1>
-                <p>Full Stack Developer | Trainer</p>
+                <h1>VARUN SURYA NEDURI</h1>
+                <p>Java Full Stack | Trainee </p>
             </div>
-
-
         </div>
+
         <div class="nav-links">
-            <a href="">About me</a> 
-            <a href="">Achievements</a> 
-            <a href="">Education</a> 
-            <a href="">Projects</a> 
+            <a href=""> About Me</a>
+            <a href="">Achivements</a>
+            <a href="">Education</a>
+            <a href="">Projects</a>
             <a href="">Contact</a>
         </div>
-        
     </nav>
+
+
+
+
+    <!--About me section-->
+
+
+
     <div class="about-container">
-            <div class="about">
-                <h1 class="about-title">H1, I'm <span style="color: green;">VarunSurya</span></h1>
-                <p class="about-description">I bulid simple and clean websites</p>
-            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minima et aliquid facilis quam consectetur
-                similique temporibus ab, unde eius, fuga sapiente aut eos soluta autem ipsam amet omnis delectus
-                officia!
+        <div class="about">
+            <h1 class="about-title">Hi,I'm <span style="color: green;">VARUN SURYA NEDURI </span></h1>
+            <p class="about-description">I build a simple and clean websites</p>
+            <p class="about-hobby">Hello,this is VARUN SURYA NEDURI a Java fullstack trainee with the strong
+                fundamentals <br>
+                <br> core computer science Web Technologies, Python, Java and passionate about bulding web scalable
+                </br> <br> applications and
+                exploring real-time knowledge.
             </p>
             <div>
-                <a href="" class="project-link">View Projects</a>
-                <a href="" class="download-cv-link">Download Cv</a>
-                
+                <a href="" class="project-link">View Projects <i class="fa-regular fa-eye"></i></a>
+                <a href="" class="download-cv-link">Download CV <i class="fa-solid fa-download"></i></a>
             </div>
         </div>
-         <img src="https://img.magnific.com/free-vector/blue-circle-with-white-user_78370-4707.jpg?semt=ais_hybrid&w=740&q=80"
-            alt="logo" width="15%" />
-        </div>
-       
-    </div>
-    <div class="achievement-container">
-        <h1>Achievements</h1>
-        <u1 type="disc"> <!--disc square circle none-->
-            <li>HTML</li>
-            <li>Small Projects</li>
-            <li>Consistency</li>
-            <li>Problem solving</li>
+        <img src="./image.png" alt="logo" width="20%" height="15%" />
     </div>
 
-    <div class="education-cointainer">
+
+
+    <!-- Services Section -->
+
+
+
+    <div class="services">
+
+        <h1>What I Do</h1>
+
+        <div class="service-container">
+
+            <div class="service-box">
+                <i class="fas fa-desktop"></i>
+                <h2>Web Design</h2>
+                <p>Designing modern and responsive websites with attractive layouts.</p>
+            </div>
+
+            <div class="service-box">
+                <i class="fas fa-code"></i>
+                <h2>Development</h2>
+                <p>Building fast and responsive websites using HTML, CSS and JavaScript.</p>
+            </div>
+
+            <div class="service-box">
+                <i class="fas fa-palette"></i>
+                <h2>UI/UX Design</h2>
+                <p>Creating beautiful and user-friendly interfaces for better experience.</p>
+            </div>
+
+            <div class="service-box">
+                <i class="fas fa-chart-line"></i>
+                <h2>SEO & Analytics</h2>
+                <p>Improving website ranking and performance through SEO.</p>
+            </div>
+
+            <div class="service-box">
+                <i class="fas fa-rocket"></i>
+                <h2>Performance</h2>
+                <p>Optimizing websites for speed and smooth user experience.</p>
+            </div>
+
+            <div class="service-box">
+                <i class="fas fa-headset"></i>
+                <h2>Support</h2>
+                <p>Providing maintenance and technical support whenever needed.</p>
+            </div>
+
+        </div>
+    </div>
+
+
+
+
+    <!--Projects Section-->
+
+
+    <div class="projects-container">
+        <h1> Projects</h1>
+        <div class="cards-group">
+            <div class="card">
+                <img src="https://margcompusoft.com/m/wp-content/uploads/2021/04/Pharmacy-Management.jpg"
+                    alt="" />
+                <h2> Project 1:Pharmacy Management System </h2>
+                <p> Developed a Pharmacy Management System using MySQL to manage medicines, 
+customers, suppliers, and sales records efficiently. </p>
+                <button><a href="">View Project</a></button>
+            </div>
+
+            <div class="card">
+                <img src="https://s3.amazonaws.com/RudraCentre/ProductImages/Articles/Types-Of-Tulsi-Plant.jpg" alt="" />
+                <h2>Project 2:Tulasi Leaf Classification</h2>
+                <p> Developed an AI-based system to classify Tulasi leaf varieties and detect leaf diseases 
+using image processing and deep learning techniques. 
+                </p>
+                <button><a href="">View Project</a></button>
+            </div>
+
+            <div class="card">
+                <img src="https://provenrobotics.ai/wp-content/uploads/2024/06/10-Types-of-Industrial-Robots-A-Full-Review.jpg"
+                    alt="" />
+                <h2> Project 3: Robotics </h2>
+                <p> • Designed and developed an autonomous Robotics to monitor environmental
+                    conditions and support smart plant care.</p>
+                <button><a href="">View Project</a></button>
+            </div>
+
+        </div>
+    </div>
+
+
+
+
+
+    <!-- Education Section -->
+
+    <div class="education-container">
         <h1>Education</h1>
-        <table border="1px" style="boarder-collapse: collapse;">
-            <tr>
+        <table border="1px">
+            <tr class="table-header">
                 <th>Qualification</th>
                 <th>Institution</th>
-                <th>Year of passing</th>
+                <th>Branch</th>
+                <th>Year</th>
+                <th>Location</th>
                 <th>Percentage</th>
             </tr>
             <tr>
-                <td>Btech</td>
-                <td>Sasi</td>
-                <td>2026</td>
-                <td>Tadepalligudum</td>
+                <td>B.Tech</td>
+                <td>Sasi Engineering College</td>
+                <td>Computer Science And Engineering</td>
+                <td>2022-2026</td>
+                <td>Tadepalligudem</td>
+                <td>75%</td>
             </tr>
             <tr>
-                <td>Intermediate</td>
-                <td>Sasi</td>
-                <td>2022</td>
-                <td>Tadepalligudum</td>
+                <td>Inter</td>
+                <td>Sasi Junior College </td>
+                <td>MPC</td>
+                <td>2020-2022</td>
+                <td>Tadepalligudem</td>
+                <td>72.8%</td>
             </tr>
             <tr>
-                <td>Tenth</td>
-                <td>St Anns's</td>
-                <td>2024</td>
-                <td>Tanuku</td>
+                <td>SSC</td>
+                <td>St. Ann’s EM School </td>
+                <td>General</td>
+                <td>2020</td>
+                <td>Tadepalligudem</td>
+                <td>100%</td>
             </tr>
         </table>
     </div>
-    <!--Projects-->
-    <div class="projects-contatiner">
-        <h1>My Projects</h1>
-        <div class="cards-group">
-            <div class="card">
-                <img src="https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-026-39182-3/MediaObjects/41598_2026_39182_Fig1_HTML.png" alt=""/>
+
+
+
+
+    <!-- Achievements and Contact Section -->
+
+
+
+
+    <div class="achievement-contact-container">
+        <div class="achievement-container">
+            <h1 style="color: white;">Achievements</h1>
+            <ul>
+                <li><i class="fa-solid fa-circle-check" style="color: green;"></i>Completed Python Full Stack
+                    Certification </li>
+                <li><i class="fa-solid fa-circle-check" style="color: green;"></i>CompletedJava Full Stack Certification
+                    </li>
+                <li><i class="fa-solid fa-circle-check" style="color: green;"></i>CompletedIntroduction to Machine
+                    Learning Certification </li>
+                <li><i class="fa-solid fa-circle-check" style="color: green;"></i>Completed Introduction to Artificial
+                    Intelligence certification </li>
+            </ul>
         </div>
-            <h2>1.Project name</h2>
-            <p>lorem ipsum dolor sit amet consectetur adipisicing elit.s
-                adipisicing elit. Quisquam, quod.
+
+        <div class="contact-container">
+            <h1 style="color: white;">Contacts</h1>
+
+            <p>
+                <i class="fa-solid fa-envelope"></i>
+                EMAIL: <a href="mailto:nedurivarun@gmail.com    "
+                    style="color: white;">nedurivarun@gmail.com</a>
             </p>
-                <div class="card">
-            <img src="https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-026-39182-3/MediaObjects/41598_2026_39182_Fig1_HTML.png" alt=""/>
-            <a href="">View Project</a>
-        </div>
-            <h2>2.Project name</h2>
-            <p>lorem ipsum dolor sit amet consectetur adipisicing elit.
+            <p>
+                <i class="fa-brands fa-github"></i>
+                GitHub: <a href="https://github.com/22K61A05B6"
+                    style="color: white;">https://github.com/22K61A05B6</a>
             </p>
-            <a href="">View Project</a>
-                <div class="card">
-            <img src="https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-026-39182-3/MediaObjects/41598_2026_39182_Fig1_HTML.png" alt=""/>
-        </div>
-            <h2>3.Project name</h2>
-            <p>lorem ipsum dolor sit amet consectetur adipisicing elit.
+
+            <p>
+                <i class="fa-solid fa-globe"></i>
+                Website: <a href="https://www.linkedin.com/in/shekar-neduri8522/"
+                    style="color: white;">https://www.linkedin.com/in/shekar-neduri8522/</a>
+            </p>
+            <p>
+                <i class="fa-solid fa-location-dot"></i>
+                Location: Tadepalligudem, Andhra Pradesh
             </p>
         </div>
-    </div>
-    </div>
-    <!--contact-->
-    <div class="contact-container">
-        <h2>Contact</h2>
-        <p>
-            <i class="fa-solid fa-envelope"></i>
-            Email : <a href="mailto:nedurivarun@gmail.com">nedurivarun@gmail.com</a>
-        </p>
-        <p>
-            <i class="fa-brands fa-github"></i>
-            GitHub : <a href="https://github.com/22K61A05B6">https://github.com/22K61A05B6</a>
-        </p>
-        <p>
-            <i class="fa-brands fa-linkedin"></i>
-            LinkedIn : <a
-                href="https://www.linkedin.com/in/shekar-neduri8522/">https://www.linkedin.com/in/shekar-neduri8522/</a>
-        </p>
-        <p> <i class="fa-solid fa-location-dot"></i> Tadepalligudum, Andhra Pradesh</p>
     </div>
 
-    <!--Declaration-->
-   <footer class="declaration-container">
+
+    <footer class="declaration-container">
         <h1>Declaration</h1>
         <div class="content-block">
             <p>I hereby declare that the above information is true and correct
                 to the best of my knowledge and belief.</p>
-            <p class="name-line">Varun Surya</p>
+            <p class="name-line">VARUN SURYA NEDURI </p>
         </div>
     </footer>
 </body>
 
 </html>
+
+
+<!-- <ol> -->
+<!-- ordered list 1 a A i I  -->
+<!-- ol type="i">
+          <li> one</li>
+          <li> two</li>
+          <li> three</li>
+          <li> four</li>
+           -->
+<!-- </ol> -->
