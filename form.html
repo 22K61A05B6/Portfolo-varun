@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <style>
+            body{
+                background-image:url(https://img.magnific.com/free-photo/sunset-snow-capped-mountains_23-2152014205.jpg?semt=ais_hybrid&w=740&q=80);
+                background-repeat: no-repeat;
+                background-position: center;
+                background-attachment: fixed;
+                background-size: cover;
+                 }
+            .form-container{
+            background: #fc4a1a;
+            background: -webkit-linear-gradient(to right, #f7b733, #fc4a1a);
+            background: linear-gradient(to right, #f7b733, #fc4a1a);
+            width: 40%;
+            border-radius: 10px;
+            margin: auto;
+            padding: 20px;
+            }
+            .form-title{
+                text-align: center;
+                line-height: 0.6;
+                color: white;
+            }
+            .form-field{
+                display: flex;
+                padding: 15px 10px;
+                border-radius: 5px;
+                background-color: white;
+            }
+            .input-field input{
+                flex: 1;
+                border: none;
+            }
+        </style>
+        </head>
+    <body>
+            <form action="">
+                <div class="form-title">
+                    <h2>Create Your Account</h2>
+                    <h3>Join us now</h3>
+                </div>
+                <div class="form-field">
+                    <label for="">Full Name</label>
+                    <div class="input-field">
+                        <i class="fa-solid fa-user"></i>
+                        <input type="text"
+                        placeholder="Enter your full name"
+                        name="fullname" required/>
+                    </div>
+                </div>
+                <div class="form-field">
+                    <label for="">Email Address</label>
+                    <div class="input-field">
+                        <i class="fa-regular fa-envelope"></i>
+                        <input type="email"
+                        placeholder="Enter your Email"
+                        name="email" required/>
+                    </div>
+                </div>
+                <div class="form-field">
+                    <label for="">Password</label>
+                    <div class="input-field">
+                        <i class="fa-solid fa-lock"></i>
+                        <input type="password"
+                        placeholder="Create a Password"
+                        name="password" required/>
+                    </div>
+                </div>
+                <div class="form-field">
+                    <label for="">Conform Password</label>
+                    <div class="input-field">
+                        <i class="fa-solid fa-lock"></i>
+                        <input type="password"
+                        placeholder="Conform your Password"
+                        name="conform-password" required/>
+                    </div>
+                </div>
+                <div class="form-radio">
+                    <label for="">Gender</label>
+
+                    <input type="radio" id="gmale" name="gender"/>
+                    <label for="gmale">Male</label>
+
+                    <input type="radio" id="gfemale" name="gender"/>
+                    <label for="gfemale">Female</label>
+            
+                    <input type="radio" id="gother" name="gender"/>
+                    <label for="gother">Other</label>
+                </div>
+                <div class="form-field">
+                    <label for="">Date of Birth</label>
+                    <div class="input-field">
+                        <i class="fa-solid fa-calendar-days"></i>
+                        <input type="date"
+                        placeholder="Select your Date of Birth"
+                        name="date-of-birth" required/>
+                    </div>
+                </div>
+                <div class="form-field">
+                    <label for="">Country</label>
+                    <div class="input-field">
+                        <select name="country">
+                            <option value="">Select your country</option>
+                            <option value="India">India</option>
+                            <option value="USA">USA</option>
+                            <option value="Australia">Australia</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-checkbox">
+                    <input id="terms" type="checkbox"/>
+                    <label for="terms">I agree to the Terms and Privacy Policy</label>
+                </div>
+                <div class="from-btn">
+                    <button>Register Now</button>
+                </div>
+                <div>
+                    <span>Already have an account?</span>
+                    <a href="">Login</a>
+                </div>
+            </form>
+    </body>
+</html>
